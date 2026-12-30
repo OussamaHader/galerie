@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie de paysages du Maroc</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body onload="ajouterTabindex()">
+  <main>
+    <h1>Paysages du Maroc</h1>
+    <div id="image" aria-live="polite">Survolez une image, ou utilisez la touche Tab, pour l’afficher ici.</div>
+    <div class="galerie">
+      <img class="preview" src="images/dunes.svg" alt="Dunes du désert sous un grand soleil" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/atlas.svg" alt="Sommets enneigés des montagnes de l’Atlas" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/ocean.svg" alt="Voilier sur l’océan au coucher du soleil" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/oasis.svg" alt="Palmier au bord d’une oasis" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/medina.svg" alt="Maisons bleues d’une médina avec leurs portes" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/nuit.svg" alt="Nuit étoilée avec un croissant de lune sur les collines" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+</body>
+</html>
